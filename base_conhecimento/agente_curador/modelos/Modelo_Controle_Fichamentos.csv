@@ -1,0 +1,3 @@
+ID,Título,Autores,Ano,Categoria,Relevância,Tipo_Documento,Status_Fichamento,Caminho_Fichamento,Data_Fichamento,Observações
+0,"<Título>","<Autores>",YYYY,"<Categoria>","Alta|Média|Baixa","Artigo|Tese|Revisão de Literatura|Capítulo de Livro|Resenha","Pendente|Fichado","<caminho_para_fichamento.md>","DD/MM/AAAA","<Observações>"
+

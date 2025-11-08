@@ -1,0 +1,3 @@
+ID,Instituição,Documento,Ano,Modalidade,Status_Fichamento,Caminho_Fichamento,Data_Fichamento,Ênfase_SDL,Observações
+0,"<Instituição>","PPC de <Curso>",YYYY,"Presencial|EAD|Híbrido","Pendente|Fichado","<caminho_para_fichamento.md>","DD/MM/AAAA","Baixa|Média|Alta","<Observações>"
+
